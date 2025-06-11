@@ -15,7 +15,7 @@ These components are the pure, direct port of the USWDS component. They are un-o
 
 You would create two primitives for the accordion:
 
-#### uswdsAccordionSection (A single expandable section)
+#### A) `uswdsAccordionSection` (A single expandable section)
 
 This component represents one "drawer" of the accordion.
 
