@@ -2,6 +2,8 @@ The Aura version of this repository combined both the component primitives and b
 
 ## 1. Primitive Components: The "Raw" Building Blocks
 
+`force-app`
+
 These components are the pure, direct port of the USWDS component. They are un-opinionated about their content and focus on encapsulating the USWDS markup, styling, and JavaScript logic. They are not intended to be directly exposed to the builder.
 
 **Key Characteristics of Primitives:**
@@ -120,6 +122,8 @@ export default class UswdsAccordionContainer extends LightningElement {
 Note: These primitives are now powerful, reusable building blocks for developers.
 
 ## 2. Composite Components: The "Builder-Ready" Experience
+
+`builder-app`
 
 This is the component you will expose to the LWR builder. It uses your primitive components internally and provides a friendly, low-code interface for site builders using @api properties for simple configuration and named slots for complex content.
 
